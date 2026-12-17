@@ -1,0 +1,331 @@
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #10111b;
+    color: white;
+    transition: 0.3s;
+    overflow-x: hidden;
+}
+
+body.light {
+    background: #f4f3fa;
+    color: #202033;
+}
+
+/* ENCABEZADO */
+
+.header {
+    width: 100%;
+    padding: 20px 8%;
+    border-bottom: 1px solid #333;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #a78bfa;
+    font-size: 30px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+#themeToggle {
+    padding: 10px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* PRESENTACIÓN */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px 10%;
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.subtitle {
+    color: #a78bfa;
+    margin-bottom: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.hero-text p {
+    line-height: 1.7;
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #a78bfa;
+    color: #171322;
+    padding: 13px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    background: #8b6be0;
+}
+
+.profile img {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid #a78bfa;
+}
+
+/* SECCIONES */
+
+.section {
+    padding: 80px 10%;
+    border-top: 1px solid #333;
+}
+
+.section h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.about {
+    max-width: 850px;
+    line-height: 2;
+    color: #aaa;
+    font-size: 17px;
+}
+
+/* PROYECTOS */
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #191b29;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+}
+
+/* IMÁGENES DE LOS PROYECTOS */
+
+.card img {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    height: 160px;
+    object-fit: cover;
+    object-position: center;
+    margin: 0 auto 20px;
+    border-radius: 12px;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #a78bfa;
+}
+
+.card p {
+    color: #aaa;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.card span {
+    color: #69d7c5;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* GUSTOS */
+
+.likes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.like {
+    background: #191b29;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.like:hover {
+    transform: scale(1.04);
+    border-color: #a78bfa;
+}
+
+/* CIERRE */
+
+.closing {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.closing h2 {
+    font-size: 35px;
+    color: #a78bfa;
+    margin-bottom: 15px;
+}
+
+.closing p {
+    color: #aaa;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #333;
+    color: #aaa;
+    font-size: 13px;
+}
+
+/* MODO CLARO */
+
+body.light .card,
+body.light .like {
+    background: white;
+    border-color: #ddd;
+}
+
+body.light .hero-text p,
+body.light .about,
+body.light .card p,
+body.light .closing p {
+    color: #68697d;
+}
+
+/* TABLETS */
+
+@media (max-width: 850px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .projects {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .likes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card img {
+        max-width: 100%;
+        height: 150px;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 12px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .profile img {
+        width: 240px;
+        height: 280px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    .card img {
+        width: 100%;
+        max-width: 280px;
+        height: 170px;
+        object-fit: cover;
+    }
+
+    .likes {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .section {
+        padding: 55px 7%;
+    }
+
+    .section h2 {
+        font-size: 28px;
+    }
+}
